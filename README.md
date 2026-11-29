@@ -9,34 +9,26 @@
   </picture>
 </p>
 
-<h1 align="center">
-  Hey there, I'm Navdeep Singh 👋
-</h1>
+<h1 align="center">Hey there, I'm Navdeep Singh 👋</h1>
 
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%F0%9F%8E%93;Python+%26+Java+Developer+%F0%9F%90%8D;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Learning+by+Building+%F0%9F%9A%80;Always+Curious%2C+Always+Building+%E2%9C%A8" alt="Typing SVG" />
 </h3>
 
 <p align="center">
-  <a href="https://github.com/MrPenguin8847">
-    <img src="https://img.shields.io/badge/GitHub-MrPenguin8847-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=MrPenguin8847&style=for-the-badge&color=ff69b4&label=PROFILE+VIEWS" alt="Profile Views"/>
-</p>
-
-<p align="center">
   <a href="https://github.com/MrPenguin8847?tab=followers">
-    <img src="https://img.shields.io/github/followers/MrPenguin8847?style=for-the-badge&logo=github&label=Followers&color=EF93C4" alt="Followers"/>
+    <img src="https://img.shields.io/github/followers/MrPenguin8847?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=EF93C4" alt="Followers"/>
   </a>
   <a href="https://github.com/MrPenguin8847?tab=repositories">
-    <img src="https://img.shields.io/github/stars/MrPenguin8847?style=for-the-badge&logo=github&label=Total%20Stars&color=F8BBD0" alt="Stars"/>
+    <img src="https://img.shields.io/github/stars/MrPenguin8847?style=for-the-badge&logo=github&logoColor=white&label=Total%20Stars&color=F8BBD0" alt="Stars"/>
   </a>
+  <img src="https://komarev.com/ghpvc/?username=MrPenguin8847&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS" alt="Profile Views"/>
 </p>
 
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                           ABOUT ME                             -->
+<!--                           ABOUT ME                              -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <h2 align="center">✨ About Me</h2>
@@ -49,13 +41,12 @@
 
 I'm a Computer Science student passionate about technology, programming, and building things that solve real-world problems.
 
-- 🎓 Pursuing B.Tech in Computer Science.
-- 💻 Learning Python, Java & Data Structures.
-- 🤖 Exploring Artificial Intelligence & Machine Learning.
-- 🛠️ Interested in software development and cybersecurity.
-- 📚 Constantly improving my problem-solving skills.
-- 🚀 Love experimenting with new technologies and building projects.
-- 🎯 My goal is to become a skilled software engineer.
+- 🎓 Pursuing B.Tech in Computer Science
+- 💻 Learning Python, Java & Data Structures
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 🛠️ Interested in software development and cybersecurity
+- 📚 Constantly improving my problem-solving skills
+- 🎯 Goal: becoming a skilled software engineer
 
 **My philosophy:**
 
@@ -76,7 +67,7 @@ I'm a Computer Science student passionate about technology, programming, and bui
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                         TECH STACK                             -->
+<!--                           TECH STACK                            -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <h2 align="center">🧰 Tech Stack & Tools</h2>
@@ -85,44 +76,35 @@ I'm a Computer Science student passionate about technology, programming, and bui
   <i>Technologies I'm learning, exploring and working with.</i>
 </p>
 
-<h3 align="center">💻 Programming Languages</h3>
-
+<h3 align="center">💻 Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark" alt="Programming Languages"/>
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark" alt="Languages"/>
 </p>
 
-<h3 align="center">🌐 Web Development</h3>
-
+<h3 align="center">🌐 Web</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs&theme=dark" alt="Web Development"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs&theme=dark" alt="Web"/>
 </p>
 
-<h3 align="center">🗄️ Databases & Data Science</h3>
-
+<h3 align="center">🗄️ Databases & Data</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,numpy,pandas&theme=dark" alt="Databases and Data Science"/>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,numpy,pandas&theme=dark" alt="Databases and Data"/>
 </p>
 
-<h3 align="center">⚙️ Development Tools</h3>
-
+<h3 align="center">⚙️ Tools</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux,bash,docker&theme=dark" alt="Development Tools"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux,bash,docker&theme=dark" alt="Tools"/>
 </p>
 
-<h3 align="center">🤖 AI & Machine Learning</h3>
-
+<h3 align="center">🤖 AI & ML</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" alt="AI and Machine Learning"/>
-</p>
-
-<p align="center">
-  <sub>Replace or remove icons to match your actual experience.</sub>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" alt="AI and ML"/>
 </p>
 
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                       GITHUB STATISTICS                        -->
+<!--                        GITHUB STATISTICS                        -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <h2 align="center">📊 GitHub Statistics</h2>
@@ -132,15 +114,11 @@ I'm a Computer Science student passionate about technology, programming, and bui
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrPenguin8847&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
 </p>
 
----
-
 <h2 align="center">🔥 Contribution Streak</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MrPenguin8847&hide_border=true&background=0D1117&stroke=EF93C4&ring=FF69B4&fire=FF69B4&currStreakNum=FFFFFF&sideNums=F8BBD0&currStreakLabel=EF93C4&sideLabels=EF93C4&dates=AAAAAA" alt="GitHub Streak Statistics"/>
+  <img src="https://streak-stats.demolab.com?user=MrPenguin8847&hide_border=true&background=0D1117&stroke=EF93C4&ring=FF69B4&fire=FF69B4&currStreakNum=FFFFFF&sideNums=F8BBD0&currStreakLabel=EF93C4&sideLabels=EF93C4&dates=AAAAAA" alt="GitHub Streak"/>
 </p>
-
----
 
 <h2 align="center">📈 Contribution Activity</h2>
 
@@ -151,23 +129,24 @@ I'm a Computer Science student passionate about technology, programming, and bui
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                       CONTRIBUTION SNAKE                       -->
+<!--                       CONTRIBUTION SNAKE                        -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MrPenguin8847/MrPenguin8847/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MrPenguin8847/MrPenguin8847/output/github-contribution-grid-snake-dark.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/MrPenguin8847/MrPenguin8847/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
 </p>
 
 <!--
-  GITHUB ACTION SETUP
+  ═══════════════ GITHUB ACTION SETUP ═══════════════
 
-  1. Create a repository named exactly: MrPenguin8847
-  2. Create the file:
-     .github/workflows/snake.yml
-
-  3. Add the following workflow:
+  1. Your profile repo must be named exactly: MrPenguin8847
+  2. Create the file: .github/workflows/snake.yml
+  3. Paste this workflow:
 
   name: Generate Contribution Snake
 
@@ -186,7 +165,6 @@ I'm a Computer Science student passionate about technology, programming, and bui
     generate:
       runs-on: ubuntu-latest
       timeout-minutes: 10
-
       steps:
         - name: Generate Snake
           uses: Platane/snk@v3
@@ -204,10 +182,8 @@ I'm a Computer Science student passionate about technology, programming, and bui
           env:
             GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-  4. Commit and push the workflow.
-  5. Go to Actions and manually run Generate Contribution Snake.
-  6. Enable GitHub Actions if required.
-  7. Replace the image URL above with your username.
+  4. Commit and push, then go to Actions → "Generate Contribution Snake" → Run workflow.
+  5. Make sure GitHub Actions is enabled for the repo.
 -->
 
 ---
@@ -219,7 +195,7 @@ I'm a Computer Science student passionate about technology, programming, and bui
 <h2 align="center">🌐 Let's Connect!</h2>
 
 <p align="center">
-  <i>Have an interesting idea, project, or opportunity? Feel free to reach out!</i>
+  <i>Have an idea, a project, or an opportunity? Feel free to reach out!</i>
 </p>
 
 <p align="center">
@@ -249,27 +225,15 @@ I'm a Computer Science student passionate about technology, programming, and bui
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                            FOOTER                              -->
+<!--                             FOOTER                              -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
+
+<h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
+
+<p align="center">
+  <b>Growing with every challenge. Improving with every commit. 🚀</b>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:FF69B4,100:F8BBD0&height=120&section=footer" width="100%" alt="Footer"/>
-</p>
-
-<h3 align="center">
-  ✨ Thanks for visiting my profile! ✨
-</h3>
-
-<p align="center">
-  <b>Keep Learning. Keep Building. Keep Growing. 🚀</b>
-</p>
-
-<p align="center">
-  <i>"The best way to predict the future is to create it."</i>
-</p>
-
-<p align="center">
-  <a href="https://github.com/MrPenguin8847">
-    <img src="https://img.shields.io/badge/Made%20with%20❤️%20by-Navdeep%20Singh-FF69B4?style=for-the-badge" alt="Made by Navdeep"/>
-  </a>
 </p>
