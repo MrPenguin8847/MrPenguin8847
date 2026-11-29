@@ -94,27 +94,28 @@
 
 <h2 align="center">⚡ Tech Stack & Tools</h2>
 
-<p align="center"><b>Languages & Web</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,html,css&theme=dark" alt="Python, Java, HTML and CSS">
-</p>
+<h3 align="center">Languages & Web</h3>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css&perline=4" alt="Languages and Web">
+</div>
 
-<p align="center"><b>Data & Development</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,jupyter,git,github&theme=dark" alt="NumPy, Pandas, Jupyter, Git and GitHub">
-</p>
-
-<p align="center"><b>Platforms & Tools</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,vercel,supabase&theme=dark" alt="VS Code, Vercel and Supabase">
-</p>
-
-<p align="center">
+<h3 align="center">Data & Development</h3>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git,github&perline=2" alt="Git and GitHub">
+  <br><br>
   <img src="https://img.shields.io/badge/SQL-FFD447?style=for-the-badge&logo=microsoftsqlserver&logoColor=16112A" alt="SQL">
-  <img src="https://img.shields.io/badge/SSMS-21D4E7?style=for-the-badge&logo=microsoftsqlserver&logoColor=16112A" alt="SQL Server Management Studio">
-  <img src="https://img.shields.io/badge/Google%20Antigravity-FF3B9D?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity">
+  <img src="https://img.shields.io/badge/NumPy-21D4E7?style=for-the-badge&logo=numpy&logoColor=16112A" alt="NumPy">
+  <img src="https://img.shields.io/badge/Pandas-8B5CF6?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+</div>
+
+<h3 align="center">Platforms & Tools</h3>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,vercel,supabase&perline=3" alt="Platforms and Tools">
+  <br><br>
+  <img src="https://img.shields.io/badge/SSMS-21D4E7?style=for-the-badge&logo=microsoftsqlserver&logoColor=16112A" alt="SSMS">
+  <img src="https://img.shields.io/badge/Antigravity-FF3B9D?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity">
   <img src="https://img.shields.io/badge/Windsurf-8B5CF6?style=for-the-badge&logo=codeium&logoColor=white" alt="Windsurf">
-</p>
+</div>
 
 ---
 
