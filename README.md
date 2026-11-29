@@ -235,7 +235,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MrPenguin8847&bg_color=16112A&color=F8EEDB&line=21D4E7&point=FFD447&area=true&hide_border=true" width="100%" alt="GitHub activity graph">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=MrPenguin8847&theme=github-compact&hide_border=true"
+    width="100%"
+    alt="GitHub activity graph"
+  />
 </p>
 
 ---
