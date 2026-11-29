@@ -26,7 +26,7 @@
   <img alt="Navdeep Singh — Computer Science Student and Aspiring AI/ML Engineer" src="art/header-dark.png" width="100%">
 </picture>
 
-<h1 align="center">Hey there, I'm Navdeep Singh! 👋</h1>
+<h1 align="center">Hey there, I'm Navdeep! 👋</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
