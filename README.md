@@ -234,13 +234,17 @@
   <img src="https://streak-stats.demolab.com?user=MrPenguin8847&hide_border=true&background=16112A&ring=FF3B9D&fire=FFD447&currStreakLabel=21D4E7&sideLabels=F8EEDB&currStreakNum=F8EEDB&sideNums=F8EEDB&dates=A99BBF" alt="GitHub contribution streak">
 </p>
 
+
+<h2 align="center">📈 GitHub Activity</h2>
+
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=MrPenguin8847&theme=github-compact&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MrPenguin8847&bg_color=16112A&color=F8EEDB&line=21D4E7&point=FFD447&area=true&hide_border=true"
     width="100%"
-    alt="GitHub activity graph"
+    alt="Navdeep's GitHub Activity Graph"
   />
 </p>
+
 
 ---
 
